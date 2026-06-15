@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/src/desafio2/desafio2.iml" filepath="$PROJECT_DIR$/src/desafio2/desafio2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/desafios-POO-aluraGC.iml" filepath="$PROJECT_DIR$/desafios-POO-aluraGC.iml" />
+      <module fileurl="file://$PROJECT_DIR$/src/desafio2/exercicio1/exercicio1.iml" filepath="$PROJECT_DIR$/src/desafio2/exercicio1/exercicio1.iml" />
+    </modules>
+  </component>
+</project>
